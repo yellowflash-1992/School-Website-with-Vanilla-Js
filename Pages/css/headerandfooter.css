@@ -1,0 +1,81 @@
+h1 {
+    margin-left: px;
+}
+
+#disable {
+    margin-right: 0px
+}
+
+.navbar-nav {
+    margin-left: 0px
+}
+
+.footer {
+    margin-right: auto;
+    color: yellow
+}
+
+.bridge {
+    padding: 30px
+}
+
+#principal {
+    height: 300px;
+    width: 300px;
+}
+
+.card-img-top {
+    height: 200px;
+    width: 300px;
+    margin: auto
+}
+
+.formhead {
+    margin-left: auto;
+    margin-right: auto
+}
+
+#studentform {
+    background-image: url('pictures/a map of nigeria.png');
+    background-repeat: no-repeat;
+    background-size: 800px;
+    background-position-x: center;
+    margin-inline-end: 30px
+}
+
+#submit {
+    margin-left: 500px;
+}
+
+.formhead {
+    text-align: justify
+}
+
+table {
+    margin-right: auto;
+    margin-left: auto;
+}
+
+table,
+td,
+th {
+    border: 1px solid black;
+}
+
+td,
+th,
+tr {
+    text-align: center
+}
+
+label {
+    color: blue
+}
+
+#p {
+    height: 200px;
+}
+
+.head {
+    background-color: #e8e9ea;
+}

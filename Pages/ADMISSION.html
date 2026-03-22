@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Admission</title>
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/fontawesome.min.css">
+    <link rel="stylesheet" href="css/mdb.min.css">
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <link rel="stylesheet" href="css/headerandfooter.css">
+</head>
+
+<body>
+    <script src="js/jquery.min.js"></script>
+    <div class="head">
+        <center>
+            <h1 style="">EMMANUEL ALAYANDE COLLEGE OF EDUCATION <br>MODEL HIGH SCHOOL OYO</h1>
+        </center>
+        <br><br>
+    </div>
+    <!-- Navbar -->
+    <nav class="navbar static-top navbar-expand-lg bg-primary navbar-dark custom">
+        <!-- Container wrapper -->
+        <div class="container-fluid">
+            <!-- Navbar brand -->
+
+
+            <!-- Toggle button -->
+            <button class="navbar-toggler" type="button" data-mdb-toggle="collapse" data-mdb-target="#navbarCenteredExample" aria-controls="navbarCenteredExample" aria-expanded="false" aria-label="Toggle navigation">
+      <i class="fas fa-bars"></i>
+    </button>
+
+
+            <a class="navbar-brand mt-2 mt-lg-0" href="#">
+                <img src="pictures/eacoed logo.png" alt="Eacoed Logo" loading="lazy" />
+            </a>
+
+            <!-- Collapsible wrapper -->
+            <div class="collapse navbar-collapse justify-content-center" id="navbarCenteredExample">
+
+
+
+                <!-- Left links -->
+                <ul class="navbar-nav mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#"></a>
+                    </li>
+                    <li class="nav-item">
+                        <a id="home" href="header and footer.html" class="btn btn-info">HOME</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#"></a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="SERVICES.html" class="btn btn-light">SERVICES</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#"></a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="ADMISSION.html" class="btn btn-danger active">ADMISSION</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#"></a>
+                    </li>
+                    <!-- Navbar dropdown -->
+                    <li class="nav-item dropdown">
+                        <div class="btn-group" role="group">
+                            <button id="btnGroupDrop1" type="button" class="btn btn-light dropdown-toggle" data-mdb-toggle="dropdown" aria-expanded="false">
+                                      STAFFS
+                                    </button>
+                            <ul class="dropdown-menu" aria-labelledby="btnGroupDrop1">
+                                <li><a class="dropdown-item" href="TeachersandManagement.html">Teachers and Managements</a></li>
+                                <li><a class="dropdown-item" href="ProfilePage.html">Profile Page</a></li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#"></a>
+                    </li>
+                    <li class="nav-item">
+                        <a id="about" href="ABOUT US.html" class="btn btn-light">ABOUT US</a>
+                    </li>
+                    <li class="nav-item">
+                        <a id="disable" class="nav-link disabled"></a>
+                    </li>
+                </ul>
+                <!-- Left links -->
+            </div>
+            <div class="d-flex align-items-md-center">
+                <a id="staff" class="btn btn-danger btn-dark btn-sm" href="Staff Login.html" role="button">Staff Log In</a>
+                <a id="student" class="btn btn-primary btn-secondary btn-sm px-3 me-2" href="STUDENT LOG IN.html" role="button">Student Log In</a>
+            </div>
+        </div>
+        <!-- Container wrapper -->
+    </nav>
+    <br><br>
+    <div class="main">
+        <div class="container1">
+            <center>
+                <h1>EACOED Model High School, Oyo.</h1>
+                <em>Motto:knowledge is power</em>
+            </center>
+        </div><br>
+        <center>
+            <h3><i>SCHOOL ADMISSION FORM</i></h3>
+        </center>
+        <hr><br>
+        <form id="studentform" class="row g-3">
+            <div class="col-md-6">
+                <label for="inputFN" class="form-label" style="color:blue">First Name:</label>
+                <input type="text" class="form-control" id="inputFN">
+            </div>
+            <div class="col-md-6">
+                <label for="inputMN" class="form-label" style="color:blue">Middle Name:</label>
+                <input type="text" class="form-control" id="inputMN">
+            </div>
+            <div class="col-md-6">
+                <label for="inputLN" class="form-label" style="color:blue">Last Name:</label>
+                <input type="text" class="form-control" id="inputLN">
+            </div>
+            <div class="col-md-6" style="margin-top: 50px;">
+                <label for="PO">Parent Occupation:</label>
+                <select name="Poccupation" id="PO">
+                    <option value=""></option>
+                    <option value="trader">trader</option>
+                    <option value="teacher">Teacher</option>
+                    <option value="banker">Banker</option>
+                    <option value="farmer">Farmer</option>
+                </select>
+            </div>
+            <div class="col-md-6">
+                <label for="inputGPnumber" class="form-label" style="color:blue">Guardian Phone NUmber:</label>
+                <input type="integer" class="form-control" id="inputGPnumber">
+            </div>
+            <div class="col-md-6">
+                <label for="inputGemail" class="form-label" style="color:blue">Guardian Email:</label>
+                <input type="email" class="form-control" id="inputGemail">
+            </div>
+
+            <div class="col-12">
+                <label for="inputAddress" class="form-label" style="color:blue">Address</label>
+                <input type="text" class="form-control" id="inputAddress" placeholder="1234 Main St">
+            </div>
+            <div class="col-md-3">
+                <label for="BG">Blood Group:</label>
+                <select name="bloodgroup" id="BG">
+                        <option value=""></option>
+                        <option value="A">A</option>
+                        <option value="O">O</option>
+                        <option value="AB">AB</option>
+                        <option value="B">B</option>
+                    </select>
+            </div>
+            <div class="col-md-3">
+                <label for="G">Genotype:</label>
+                <select name="genotype" id="G">
+                        <option value=""></option>
+                        <option value="AA">AA</option>
+                        <option value="AS">AS</option>
+                        <option value="SS">SS</option>
+                    </select>
+            </div>
+            <div class="col-md-3">
+                <label for="gender ">Gender:</label>
+                <select name="gender " id="gender ">
+                            <option value=" "></option>
+                            <option value="male ">Male</option>
+                            <option value="female ">Female</option>
+                        </select>
+            </div>
+            <div class="col-md-3">
+                <label for="SN ">Special Needs:</label>
+                <select name="specialneeds " id="SN ">
+                            <option value=" "></option>
+                             <option value="male ">YES</option>
+                              <option value="female ">NO</option>
+                    </select>
+            </div>
+
+
+            <div class="col-md-4 ">
+                <label for="inputCity " class="form-label" style="color:blue">City:</label>
+                <input type="text " class="form-control " id="inputCity ">
+            </div>
+            <div class="col-md-4 ">
+                <label for="inputState " class="form-label" style="color:blue">State:</label>
+                <select id="inputState " class="form-select ">
+                <option selected>Choose...</option>
+                <option value="kano">Kano</option>
+                    <option value="kaduna">Kaduna</option>
+                    <option value="oyo">Oyo</option>
+                    <option value="lagos">Lagos</option>
+                    <option value="kogi">Kogi</option>
+                    <option value="abuja">Abuja</option>
+              </select>
+            </div>
+            <div class="col-md-4 ">
+                <label for="inputCountry " class="form-label" style="color:blue">Country:</label>
+                <select id="inputCountry " class="form-select ">
+                    <option selected>Choose...</option>
+                    <option value="ghana">Ghana</option>
+                    <option value="egypt">Egypt</option>
+                    <option value="libya">Libya</option>
+                    <option value="nigeria">Nigeria</option>
+                    <option value="sa">South Africa</option>
+                    <option value="niger">Niger</option>
+                  </select>
+            </div>
+
+            <div class="col-md-2 ">
+                <label for="DOB " class="form-label" style="color:blue">Date of Birth:</label>
+                <input type="date" class="form-control " id="inputDOB ">
+            </div>
+
+            <div class="col-md-2 " style="margin-top:45px">
+                <label for="class">Class for which admission is being sought:</label></div>
+            <div class="col-md-8 " style="margin-top:65px">
+                <label for="N1">Nursery1</label>
+                <input type="radio" name="class" id="N1">
+                <label for="N2">Nursery2</label>
+                <input type="radio" name="class" id="N2">
+                <label for="N3">Nursery3</label>
+                <input type="radio" name="class" id="N3">
+                <label for="P1">Primary1</label>
+                <input type="radio" name="class" id="P1">
+                <label for="P2">Primary2</label>
+                <input type="radio" name="class" id="P2">
+                <label for="P3">Primary3</label>
+                <input type="radio" name="class" id="P3">
+                <label for="jss1">JSS1</label>
+                <input type="radio" name="class" id="jss1">
+                <label for="jss2">JSS2</label>
+                <input type="radio" name="class" id="jss2">
+                <label for="jss3">JSS3</label>
+                <input type="radio" name="class" id="jss3">
+                <label for="ss1">SS1</label>
+                <input type="radio" name="class" id="ss1">
+                <label for="ss2">SS2</label>
+                <input type="radio" name="class" id="ss2">
+                <label for="ss3">SS3</label>
+                <input type="radio" name="class" id="ss3">
+            </div>
+
+
+            <div class="col-md-2 ">
+                <label for="inputZip " class="form-label" style="color:blue">Zip</label>
+                <input type="text " class="form-control " id="inputZip ">
+            </div>
+            <div class="col-2"></div>
+
+            <div class="col-3">
+                <label for="inputSC " class="form-label" style="color:blue">State Code</label>
+                <input type="text" class="form-control " id="inputSC ">
+            </div>
+
+            <br><br>
+            <hr>
+            <p style="color:blue">For Official Use Only:</p>
+            <div class="col-12 ">
+                <div class="form-check ">
+                    <input class="form-check-input" type="checkbox" id="gridCheck">
+                    <label class="form-check-label " for="gridCheck">
+                  This is to ceritfy that your ward in the name above have been granted admission to our school. Thank you
+                </label>
+                </div>
+            </div>
+            <br><br><br><br>
+
+            <div class="d-grid gap-2 col-6 mx-auto ">
+                <a class="btn btn-primary" href="STUDENT LOG IN.html" role="button">SUBMIT</a>
+            </div>
+        </form>
+    </div>
+
+
+
+
+    <br><br><br><br>
+
+    <nav id="bottom " class="navbar fixed-bottom navbar-expand-lg bg-primary navbar-dark ">
+
+        <div class="container-fluid ">
+            <a class="navbar-brand " href="# ">Events</a>
+
+
+            <button class="navbar-toggler " type="button " data-mdb-toggle="collapse " data-mdb-target="#navbarSupportedContent " aria-controls="navbarSupportedContent " aria-expanded="false " aria-label="Toggle navigation ">
+                        <i class="fas fa-bars "></i>
+                      </button>
+
+
+            <div class="collapse navbar-collapse " id="navbarSupportedContent ">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0 ">
+
+
+                    <li class="nav-item ">
+                        <a class="nav-link " href="# ">News</a>
+                    </li>
+
+
+                    <li class="nav-item dropdown dropup ">
+                        <a class="nav-link dropdown-toggle " href="# " id="navbarDropdown " role="button " data-mdb-toggle="dropdown " aria-expanded="false ">
+                              Other Services
+                            </a>
+
+                        <ul class="dropdown-menu " aria-labelledby="navbarDropdown ">
+                            <li>
+                                <a class="dropdown-item " href="# ">Extra-Lesson</a>
+                            </li>
+                            <li>
+                                <a class="dropdown-item " href="# ">Child Support</a>
+                            </li>
+                            <li>
+                                <hr class="dropdown-divider " />
+                            </li>
+                            <li>
+                                <a class="dropdown-item " href="# ">Articles</a>
+                            </li>
+                        </ul>
+                    </li>
+
+                </ul>
+                <ul class="navbar-nav d-flex flex-row me-1 ">
+                    <li class="nav-item me-3 me-lg-0 ">
+                        <a class="nav-link " href="# "><i class="fas fa-shopping-cart "></i></a>
+                    </li>
+                    <li class="nav-item me-3 me-lg-0 ">
+                        <a class="nav-link " href="# "><i class="fab fa-twitter "></i></a>
+                    </li>
+                </ul>
+
+
+                <h3 class="footer ">KNOWLEDGE IS POWER!!!</h3>
+
+                <form class="w-auto ">
+                    <input type="search " class="form-control " placeholder="Type query " aria-label="Search ">
+                </form>
+
+            </div>
+        </div>
+    </nav>
+
+
+    <script src="js/bootstrap.min.js "></script>
+    <script src="js/mdb.min.js "></script>
+</body>
+
+</html>

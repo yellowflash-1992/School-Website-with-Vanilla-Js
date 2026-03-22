@@ -1,0 +1,38 @@
+.container1 {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+    background-color: blue;
+    color: white
+}
+
+.container {
+    background-color: rgb(163, 120, 120)
+}
+
+#name,
+#phonenumber,
+#email-address,
+#password,
+#Cpassword,
+#age,
+#DOB,
+#sex,
+#username,
+#Jclasstype,
+#Sclasstype,
+#Haddress,
+#state,
+#LGA,
+#nationality,
+#disability,
+#ifyes,
+Jclasses,
+Sclasses {
+    border-radius: 5px;
+    background-color: rgba(255, 255, 255, 0.705);
+    color: red(134, 13, 13, 0.116)
+}
+
+name {
+    color: rgba(143, 93, 93, 0.068)
+}
